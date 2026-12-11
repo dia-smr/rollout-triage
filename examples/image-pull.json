@@ -1,0 +1,13 @@
+{
+  "target": "shop/checkout/revision-17",
+  "events": [
+    {"target": "shop/checkout/revision-17", "reason": "Failed"},
+    {"target": "shop/worker/revision-3", "reason": "FailedScheduling"}
+  ],
+  "containers": [
+    {"target": "shop/checkout/revision-17", "waiting": "ImagePullBackOff"}
+  ],
+  "changes": [
+    {"target": "shop/checkout/revision-17", "field": "image", "changed": true}
+  ]
+}
